@@ -377,3 +377,13 @@ Returns whether [`Streamer_ToggleErrorCallback`](#Streamer_ToggleErrorCallback) 
 
 Toggles whether items are destroyed from the script this native is called from automatically.
 * By default, this is turned on for every script.
+
+#### <a name="Streamer_ToggleShotObjects">Streamer_ToggleShotObjects`(playerid, toggle)`</a>
+>* **Parameters:**
+>    * `playerid`: The player ID.
+>    * `toggle`: `0` to turn off, `1` to turn on.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Toggle whether or not a player can shoot dynamic objects.
+* By default, this is turned on for every player.
